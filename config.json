@@ -1,0 +1,6 @@
+{
+  "workstation_id": 1,
+  "mode": "fixed",
+  "target_weight": 3.0,
+  "tolerance": 0.2
+}
